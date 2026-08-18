@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Science & Analytics Project</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Anon Hossain</h2>
+
+        <div>
+            <a href="#about">About</a>
+            <a href="#dataset">Dataset</a>
+            <a href="#orange">Orange ML</a>
+            <a href="#powerbi">Power BI</a>
+            <a href="#spss">SPSS</a>
+        </div>
+    </nav>
+
+
+    <!-- About -->
+    <section id="about" class="section about">
+
+        <div class="profile-image">
+            <!-- Add your image here later -->
+            <img src="././output/profile_picture.jpeg" alt="Anon Hossain">
+        </div>
+
+        <div class="about-content">
+
+            <h1>Anon Hossain</h1>
+
+            <h3>AI Developer — Join Venture AI</h3>
+
+            <p>
+                Research-based MSc in the Department of Software Engineering,
+                Major in Data Science.
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                anonhossain1710@gmail.com
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                01741097116
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Dataset -->
+    <section id="dataset" class="section">
+
+        <h2>Car Workshop Dataset</h2>
+
+        <p>
+            A sample dataset containing customer, vehicle, service,
+            cost, payment, and warranty information.
+        </p>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Service ID</th>
+                        <th>Customer</th>
+                        <th>Gender</th>
+                        <th>Age</th>
+                        <th>City</th>
+                        <th>Car Brand</th>
+                        <th>Car Model</th>
+                        <th>Car Year</th>
+                        <th>Fuel</th>
+                        <th>Mileage</th>
+                        <th>Service Type</th>
+                        <th>Total Cost</th>
+                        <th>Rating</th>
+                        <th>Warranty</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>S001</td>
+                        <td>Rahim Ahmed</td>
+                        <td>Male</td>
+                        <td>34</td>
+                        <td>Dhaka</td>
+                        <td>Toyota</td>
+                        <td>Corolla</td>
+                        <td>2018</td>
+                        <td>Petrol</td>
+                        <td>68500</td>
+                        <td>Oil Change</td>
+                        <td>70</td>
+                        <td>5</td>
+                        <td>No</td>
+                    </tr>
+
+                    <tr>
+                        <td>S002</td>
+                        <td>Nusrat Jahan</td>
+                        <td>Female</td>
+                        <td>29</td>
+                        <td>Chittagong</td>
+                        <td>Honda</td>
+                        <td>Civic</td>
+                        <td>2020</td>
+                        <td>Petrol</td>
+                        <td>45200</td>
+                        <td>Brake Service</td>
+                        <td>270</td>
+                        <td>4</td>
+                        <td>No</td>
+                    </tr>
+
+                    <tr>
+                        <td>S003</td>
+                        <td>Tanvir Hasan</td>
+                        <td>Male</td>
+                        <td>41</td>
+                        <td>Dhaka</td>
+                        <td>Toyota</td>
+                        <td>Axio</td>
+                        <td>2017</td>
+                        <td>Hybrid</td>
+                        <td>78300</td>
+                        <td>Battery Check</td>
+                        <td>95</td>
+                        <td>4</td>
+                        <td>Yes</td>
+                    </tr>
+
+                    <tr>
+                        <td>S004</td>
+                        <td>Sadia Islam</td>
+                        <td>Female</td>
+                        <td>36</td>
+                        <td>Sylhet</td>
+                        <td>Nissan</td>
+                        <td>X-Trail</td>
+                        <td>2019</td>
+                        <td>Petrol</td>
+                        <td>62100</td>
+                        <td>Engine Repair</td>
+                        <td>930</td>
+                        <td>4</td>
+                        <td>No</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+
+    <!-- Orange ML -->
+    <section id="orange" class="section">
+
+        <h2>Orange Data Mining</h2>
+
+        <h3>Venn Diagram</h3>
+
+        <div class="image-box">
+
+            <img
+                src="./output/orange_vendiagram.png"
+                alt="Venn Diagram"
+            >
+
+        </div>
+
+        <p>
+            The Venn Diagram compares two datasets based on their service
+            records. In this example, 70 records belong to the first dataset,
+            60 records belong to the second dataset, and 29 records overlap,
+            meaning those 29 service records are common to both datasets.
+            The remaining 41 and 31 records belong exclusively to their
+            respective datasets.
+        </p>
+
+
+        <h3>Mosaic Plot — Gender vs Payment Method</h3>
+
+        <div class="image-box">
+
+            <img
+                src="./output/orange_sieve Diagram.png"
+                alt="Mosaic Plot"
+            >
+
+        </div>
+
+        <p>
+            The Mosaic Plot shows the relationship between Gender and Payment
+            Method across all 200 service records. The chi-square test gives
+            χ² = 1.10, p = 0.576, indicating that there is no statistically
+            significant association between gender and payment method in
+            this dataset.
+        </p>
+
+
+        <h3>Stacked Bar Chart — City vs Fuel Type</h3>
+
+        <div class="image-box">
+
+            <img
+                src="./output/orange_boxplot.png"
+                alt="Stacked Bar Chart"
+            >
+
+        </div>
+
+        <p>
+            The Stacked Bar Chart shows the distribution of different Fuel
+            Types across each City. It helps compare how Petrol, Hybrid,
+            Diesel, and Octane vehicles are distributed among the cities.
+            The chi-square test gives χ² = 43.40, p = 0.001, df = 18,
+            indicating a statistically significant relationship between
+            city and fuel type.
+        </p>
+
+    </section>
+
+
+    <!-- Power BI -->
+    <section id="powerbi" class="section">
+
+        <h2>Power BI</h2>
+
+        <div class="image-box">
+
+            <img
+                src="./output/Power_bi.png"
+                alt="Car Workshop Power BI Dashboard"
+            >
+
+        </div>
+
+        <p>
+            This dashboard provides an overview of 200 car workshop service
+            records, including total revenue of approximately 83K, 58K in
+            parts costs, and services across 7 cities. It highlights
+            car-brand service distribution, warranty claims, gender and
+            payment-method patterns, and total service costs by brand.
+            The dashboard helps identify customer trends, popular car brands,
+            warranty activity, and major cost contributors for better
+            workshop performance analysis.
+        </p>
+
+    </section>
+
+
+    <!-- SPSS -->
+    <section id="spss" class="section">
+
+        <h2>SPSS Statistical Analysis</h2>
+
+        <p>
+            Statistical analysis was performed using IBM SPSS, including
+            One-Sample T-Test, Independent-Samples T-Test, Linear Regression,
+            and Artificial Neural Network analysis.
+        </p>
+
+        <div class="analysis-list">
+
+            <div>
+                <h3>One-Sample T-Test</h3>
+                <div class="image-box">
+
+            <img
+                src="./output/1 sample t test Age.png"
+                alt="One Sample T-Test Analysis of Age"
+            >
+            </div>
+
+            <div class="image-box">
+
+            <img
+                src="./output/1 sample t test Milage.png"
+                alt="One Sample T-Test Analysis of Milage"
+            >
+            </div>
+
+            <div class="image-box">
+
+            <img
+                src="./output/1 sample t test year.png"
+                alt="One Sample T-Test Analysis of Year"
+            >
+            </div>
+                <p>
+                    Used to determine whether the mean of a variable is
+                    significantly different from a specified value.
+                </p>
+            </div>
+
+            <div>
+                <h3>Independent-Samples T-Test</h3>
+
+                <div class="image-box">
+
+            <img
+                src="./output/Independent Sample t test Mileage and Gender.png"
+                alt="Independent Samples T-Test Analysis of Mileage and Gender"
+            >
+            </div>
+
+            <div class="image-box">
+
+            <img
+                src="./output/Independent Sample t test service duration and Gender.png"
+                alt="Independent Samples T-Test Analysis of Service Duration and Gender"
+            >
+            </div>
+            <div class="image-box">
+
+            <img
+                src="./output/Independent Sample t test Total_price and Gender.png"
+                alt="Independent Samples T-Test Analysis of Total Price and Gender"
+            >
+            </div>
+                <p>
+                    Used to compare the means of two independent groups.
+                </p>
+            </div>
+
+            <div>
+                <h3>Linear Regression</h3>
+                <div class="image-box">
+
+            <img
+                src="./output/Regression 1 - Mileage and Service_Duration_Hours.png"
+                alt="Linear Regression Analysis of Mileage and Service Duration"
+            >
+            </div>
+            <div class="image-box">
+
+            <img
+                src="./output/Regression 1 - Mileage and Total_cost.png"
+                alt="Linear Regression Analysis of Mileage and Total Cost"
+            >
+            </div>
+            <div class="image-box">
+
+            <img
+                src="./output/Regression 1 - Service Cost and Service_Duration_Hours.png"
+                alt="Linear Regression Analysis of Service Cost and Service Duration"
+            >
+            </div>
+                <p>
+                    Used to examine whether one variable can significantly
+                    predict another variable.
+                </p>
+            </div>
+
+            <div>
+                <h3>Artificial Neural Network</h3>
+                <div class="image-box">
+
+            <img
+                src="./output/ANN 1.png"
+                alt="Artificial Neural Network Analysis"
+            >
+            </div>
+
+            <div class="image-box">
+
+            <img
+                src="./output/ANN 2.png"
+                alt="Artificial Neural Network Analysis"
+            >
+            </div>
+                <p>
+                    Used to explore predictive modeling using a
+                    multilayer perceptron neural network.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 Anon Hossain — Data Science & Analytics Project
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

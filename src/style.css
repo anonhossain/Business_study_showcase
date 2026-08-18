@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* Navigation */
+
+nav {
+    background: #222;
+    color: white;
+
+    padding: 15px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* Sections */
+
+.section {
+    width: 85%;
+    max-width: 1100px;
+
+    margin: 50px auto;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 10px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+}
+
+.section h3 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+
+/* About */
+
+.about {
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+}
+
+.profile-image img {
+    width: 200px;
+    height: 200px;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+}
+
+.about-content h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+
+/* Dataset Table */
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+
+    padding: 10px;
+
+    text-align: left;
+}
+
+th {
+    background: #222;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f5f5f5;
+}
+
+
+/* Images */
+
+.image-box {
+    width: 100%;
+
+    margin: 20px 0;
+
+    text-align: center;
+}
+
+.image-box img {
+    max-width: 100%;
+
+    height: auto;
+
+    border: 1px solid #ddd;
+
+    border-radius: 8px;
+}
+
+
+/* SPSS */
+
+.analysis-list {
+    margin-top: 20px;
+}
+
+.analysis-list div {
+    border: 1px solid #ddd;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+    border-radius: 8px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #222;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    margin-top: 50px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    nav a {
+        margin-left: 8px;
+        margin-right: 8px;
+    }
+
+    .about {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .section {
+        width: 95%;
+
+        padding: 25px;
+    }
+
+}
